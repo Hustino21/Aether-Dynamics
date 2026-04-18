@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Aether Dynamics - The Kinetic Monolith</title>
+    <script src="script.js"></script>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Manrope:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="font-body antialiased bg-surface text-on-surface overflow-x-hidden">
+    <nav class="bg-[#0b1326]/80 backdrop-blur-xl docked full-width top-0 sticky z-50 shadow-[0_20px_50px_rgba(6,14,32,0.5)]">
+        <div class="flex justify-between items-center w-full px-8 py-6 max-w-none">
+            <a class="flex items-center gap-3 font-['Space_Grotesk'] font-bold text-2xl tracking-tighter text-white hover:text-cyan-300 transition-all" href="index.html">
+                <img src="logo.png" alt="Aether Dynamics Logo" class="h-12 w-auto object-contain" />
+                AETHER DYNAMICS
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a class="font-['Space_Grotesk'] tracking-tight text-sm uppercase text-cyan-400 border-b-2 border-cyan-400 pb-1 hover:bg-cyan-500/10 hover:text-cyan-300 transition-all px-3 pt-1 rounded" href="index.html">Home</a>
+                <a class="font-['Space_Grotesk'] tracking-tight text-sm uppercase text-slate-400 hover:text-white transition-colors duration-300 hover:bg-cyan-500/10 hover:text-cyan-300 transition-all px-3 py-1 rounded" href="game.html">Game</a>
+                <a class="font-['Space_Grotesk'] tracking-tight text-sm uppercase text-slate-400 hover:text-white transition-colors duration-300 hover:bg-cyan-500/10 hover:text-cyan-300 transition-all px-3 py-1 rounded" href="fleet.html">Fleet</a>
+                <a class="font-['Space_Grotesk'] tracking-tight text-sm uppercase text-slate-400 hover:text-white transition-colors duration-300 hover:bg-cyan-500/10 hover:text-cyan-300 transition-all px-3 py-1 rounded" href="legacy.html">History</a>
+                <a class="font-['Space_Grotesk'] tracking-tight text-sm uppercase text-slate-400 hover:text-white transition-colors duration-300 hover:bg-cyan-500/10 hover:text-cyan-300 transition-all px-3 py-1 rounded" href="technology.html">Tech</a>
+            </div>
+            <button class="magnetic hidden md:flex items-center justify-center bg-primary-container text-on-primary px-6 py-2 rounded-md font-label font-bold tracking-wide uppercase scale-95 active:scale-90 transition-transform hover:bg-primary-fixed">
+                Mission Control
+            </button>
+            <button class="md:hidden text-white">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+            </button>
+        </div>
+    </nav>
+    <header class="relative min-h-[921px] flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img alt="Earth from space with glowing orbital lines and subtle high-tech interface overlays" class="w-full h-full object-cover opacity-30 mix-blend-screen" data-alt="Earth from space with glowing orbital lines and subtle high-tech interface overlays" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAP7eVfkwU-iW-w-5lFV07ki9SkXpWJIMP0IAnGa4GWY_OWpl1hkrQZy_EndoXneSkTdkuHYfqtyn32AhiuLonDMrW5bXTdOVE12fWqC6kVgLavxmxaQG7unzDSoS_eu2AMFtyUXVrA88v-l37lzr8cqYDPGrafSeXlN16QA3NNyR9GN6OieR9fHXlHkjMMUjHoXV_XQcAlYs2yhBwBXT10joSYnT6TTFS8el4EpSvjLvBccgsLSF6tltJ7t5kHnlKNvauLxyBPbO8"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/80 to-transparent"></div>
+        </div>
+        <div class="relative z-10 container mx-auto px-6 md:px-12 flex flex-col items-center justify-center text-center mt-16 md:mt-0">
+            <div class="max-w-4xl space-y-8 flex flex-col items-center">
+                <div class="inline-flex items-center space-x-2 bg-surface-container-low px-3 py-1.5 rounded-sm border border-outline-variant/15 shadow-[0_0_15px_rgba(138,235,255,0.1)]">
+                    <span class="w-2 h-2 rounded-full bg-primary shadow-[0_0_8px_rgba(138,235,255,0.8)]"></span>
+                    <span class="font-label text-xs uppercase tracking-widest text-primary">Orbital Transit Active</span>
+                </div>
+                <h1 class="animate-on-scroll decrypt-text font-headline text-5xl md:text-7xl lg:text-8xl font-bold leading-tight tracking-tight text-on-surface">
+                    Bridging the World in <br/>
+                    <span class="text-[#2fd9f4]">Under Two Hours</span>
+                </h1>
+                <p class="animate-on-scroll delay-100 font-body text-lg md:text-xl text-on-surface-variant max-w-2xl font-light leading-relaxed">
+                    Aether Dynamics redefines global mobility. Experience the kinetic monolith of aerospace engineering—silent, carbon-neutral propulsion across the stratosphere.
+                </p>
+                <div class="animate-on-scroll delay-200 pt-4 flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6 justify-center w-full">
+                    <button class="magnetic bg-surface-variant/60 backdrop-blur-xl text-on-surface font-label font-bold px-8 py-4 rounded-md border border-outline-variant/20 hover:bg-surface-container-highest transition-all uppercase tracking-widest text-sm flex items-center justify-center group shadow-[0_0_30px_rgba(34,211,238,0.05)]">
+                        Explore the Fleet
+                        <span class="material-symbols-outlined ml-2 group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                    </button>
+                    <button class="text-primary font-label px-6 py-4 uppercase tracking-[0.05em] text-sm hover:text-primary-container transition-colors flex items-center justify-center">
+                        View Telemetry Data
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="py-24 bg-surface relative overflow-hidden">
+        <div class="container mx-auto px-6 md:px-12 relative z-10">
+            <div class="animate-on-scroll flex flex-col md:flex-row items-center gap-16">
+                <div class="md:w-1/2 space-y-6">
+                    <h2 class="font-headline text-3xl md:text-4xl font-bold text-on-surface tracking-tight">
+                        <span class="text-primary">Global Impact:</span> Erasing Borders
+                    </h2>
+                    <p class="font-body text-on-surface-variant text-lg leading-relaxed font-light">
+                        Hypersonic travel isn't just about speed; it's about proximity. By reducing intercontinental travel times to mere hours, Aether Dynamics is compressing the globe, fostering unprecedented cultural exchange, and accelerating global commerce.
+                    </p>
+                    <ul class="space-y-4 pt-4 font-label text-sm uppercase tracking-widest text-on-surface-variant">
+                        <li class="flex items-center space-x-3"><span class="material-symbols-outlined text-primary">public</span> <span>Tokyo to New York in 1H 45M</span></li>
+                        <li class="flex items-center space-x-3"><span class="material-symbols-outlined text-primary">currency_exchange</span> <span>Accelerated Global Markets</span></li>
+                        <li class="flex items-center space-x-3"><span class="material-symbols-outlined text-primary">diversity_3</span> <span>Unprecedented Cultural Proximity</span></li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 relative">
+                    <div class="aspect-video rounded-lg overflow-hidden border border-outline-variant/20 shadow-[0_0_50px_rgba(34,211,238,0.05)]">
+                        <img alt="Global Network" class="w-full h-full object-cover opacity-60 hover:opacity-80 transition-opacity duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEYMcIL6SWppe-vDpErHiB9Q64wXEgju01MIFX5icpJQAiHIY5EaDJrk09QEUx4bs8TR-m4W5bU1NFrpsjoZWDLkrjrJkESNRQgqbQWsDW3pQQT0jMc9I7vMtPuPVyGuQag6eJTxexJJec_Weqbg8YkyNMm-CSBN-Gf2pkvRvkNYwQ71kvCZvEDVvymySQl2-1CfBlYB5EV8ty1l7qKLJX3lnXh05ctzaThcPutCXuHBAbjdZwhxPeGT7rjAp9j4IfATf00qN4E70"/>
+                    </div>
+                    <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-primary/10 blur-2xl rounded-full"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 bg-surface-container-lowest relative">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="font-label text-xs uppercase tracking-widest text-primary">Next-Gen Propulsion</span>
+                <h2 class="font-headline text-3xl md:text-4xl font-bold text-on-surface tracking-tight">Sustainable Innovation</h2>
+                <p class="font-body text-on-surface-variant text-lg font-light">The Aether-Core represents a paradigm shift in aerospace engineering, achieving staggering speeds with a zero-carbon footprint.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="tilt-card animate-on-scroll bg-surface-container-low p-8 rounded-lg border border-outline-variant/15 hover:border-primary/30 transition-colors group">
+                    <span class="tilt-card-content material-symbols-outlined text-4xl text-primary mb-6 group-hover:scale-110 transition-transform">eco</span>
+                    <h3 class="tilt-card-content font-headline text-xl font-bold mb-3 text-on-surface">Zero Emissions</h3>
+                    <p class="tilt-card-content font-body text-on-surface-variant text-sm leading-relaxed">Our proprietary closed-loop plasma drive completely eliminates atmospheric exhaust, preserving the stratosphere.</p>
+                </div>
+                <div class="tilt-card animate-on-scroll delay-100 bg-surface-container-low p-8 rounded-lg border border-outline-variant/15 hover:border-primary/30 transition-colors group">
+                    <span class="tilt-card-content material-symbols-outlined text-4xl text-primary mb-6 group-hover:scale-110 transition-transform">bolt</span>
+                    <h3 class="tilt-card-content font-headline text-xl font-bold mb-3 text-on-surface">Kinetic Harvesting</h3>
+                    <p class="tilt-card-content font-body text-on-surface-variant text-sm leading-relaxed">Advanced hull metamaterials harvest thermal friction during atmospheric re-entry, converting it back into usable energy.</p>
+                </div>
+                <div class="tilt-card animate-on-scroll delay-200 bg-surface-container-low p-8 rounded-lg border border-outline-variant/15 hover:border-primary/30 transition-colors group">
+                    <span class="tilt-card-content material-symbols-outlined text-4xl text-primary mb-6 group-hover:scale-110 transition-transform">volume_off</span>
+                    <h3 class="tilt-card-content font-headline text-xl font-bold mb-3 text-on-surface">Sonic Dampening</h3>
+                    <p class="tilt-card-content font-body text-on-surface-variant text-sm leading-relaxed">Revolutionary aerodynamic baffling completely neutralizes the sonic boom, allowing for overland hypersonic transit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-24 bg-surface border-t border-outline-variant/10">
+        <div class="container mx-auto px-6 md:px-12 text-center">
+            <h2 class="font-label text-sm uppercase tracking-[0.2em] text-on-surface-variant mb-12">Strategic Collaborators</h2>
+            <div class="flex flex-wrap justify-center items-center gap-12 md:gap-24 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
+                <div class="font-headline text-2xl font-bold text-on-surface">NEXUS<span class="text-primary font-light">CORP</span></div>
+                <div class="font-headline text-2xl font-bold text-on-surface">AERO<span class="text-primary font-light">PRIME</span></div>
+                <div class="font-headline text-2xl font-bold text-on-surface">STELLAR<span class="text-primary font-light">DYNAMICS</span></div>
+                <div class="font-headline text-2xl font-bold text-on-surface">VANGUARD<span class="text-primary font-light">IND</span></div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-[#060e20] font-['Inter'] text-xs tracking-widest uppercase w-full py-12 border-t border-slate-800/20 flat no shadows text-slate-500 hover:text-slate-300 transition-colors opacity-80 hover:opacity-100 flex flex-col md:flex-row justify-between items-center px-12 max-w-7xl mx-auto">
+        <div class="flex items-center gap-3 font-['Space_Grotesk'] font-black text-slate-100 mb-6 md:mb-0 text-lg">
+            <img src="logo.png" alt="Aether Dynamics Logo" class="h-10 w-auto opacity-80 object-contain" />
+            AETHER DYNAMICS
+        </div>
+        <div class="flex space-x-6 mb-6 md:mb-0">
+            <a class="hover:text-cyan-400 transition-colors" href="#">Privacy Policy</a>
+            <a class="hover:text-cyan-400 transition-colors" href="#">Fleet Specifications</a>
+            <a class="hover:text-cyan-400 transition-colors" href="#">Legal</a>
+            <a class="hover:text-cyan-400 transition-colors" href="#">Contact</a>
+        </div>
+        <div class="text-center md:text-right">
+            © 2024 AETHER DYNAMICS. ENGINEERED FOR THE KINETIC MONOLITH.
+        </div>
+    </footer>
+</body></html>
